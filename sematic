@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>sematic</title>
+        <style>
+            div {
+            background-color: yellow;
+            padding: 10px}
+        </style>
+        </head>
+        <body>
+        <div>
+            <h2>london</h2>
+            <p>london is the capital of england</p>
+        </div>
+            <header>
+            <h1> navigational links</h1>
+            <nav>
+            <ul>
+<li><a href="#home">home</a></li>
+<li><a href="#posts">posts</a></li>
+<li><a href="contacts">contacts</a></li>
+            </ul>
+            </nav>
+            </header>
+            <main>
+                <section>
+                    <article>
+                        <aside>
+                        <h2> facts about dogs</h2>
+                        <p>dogs have a sense of time but don't understand the concept of time unlike humans dogs don't have the ability to create actual measure of time like the second,the hour,the minute, and they don't know how to read clock so, telling them i'll be back in 15 minutes won't really do much but we understand that you feel like you have to do it anyway dogs are capable of being trained based on pasts events and can be taught to anticipate future events based on past experiences pavlov's dogs are the perefect example of this 
+                        </p>
+                    </article>
+                    </aside>
+                    <aside>
+                        <p>the dog is domesticated descendant of wolf also called the domestic dog it is derived from extinct plestiocene wolves and the modern wolf is the dog </p>
+                    </aside>
+                    </section>
+                    <figure>
+                        <img src="dog image.jpg"/>
+                        <figcaption> a cute dog </figcaption>
+                    </figure>
+                
+            </main>
+            <footer>contact me at +91 9455652183</footer>
+            
+        </body>
+    
+</html>
